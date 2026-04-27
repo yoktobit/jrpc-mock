@@ -1,0 +1,13 @@
+[package]
+name = "jrpc-mock"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+async-stream = "0.3"
+axum = { version = "0.8", features = ["http1", "json", "tokio"] }
+bytes = "1.10"
+crossterm = "0.29"
+ratatui = "0.29"
+serde_json = "1.0"
+tokio = { version = "1.46", features = ["full"] }

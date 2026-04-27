@@ -1,0 +1,116 @@
+[
+  {
+    "id": "1777318342281",
+    "timestamp": 1777318342281,
+    "request": {
+      "id": "1777318342275",
+      "name": "New Request",
+      "method": "GET",
+      "url": "http://localhost/stream",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "none"
+      },
+      "auth": {
+        "type": "none"
+      }
+    },
+    "response": {
+      "status": 0,
+      "statusText": "Error",
+      "headers": {},
+      "body": "Request failed: fetch failed",
+      "time": 4,
+      "size": 0,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1777318430292",
+    "timestamp": 1777318430292,
+    "request": {
+      "id": "1777318351896",
+      "name": "New Request",
+      "method": "GET",
+      "url": "http://localhost:8080/stream",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "none"
+      },
+      "auth": {
+        "type": "none"
+      }
+    },
+    "response": {
+      "status": 0,
+      "statusText": "Cancelled",
+      "headers": {},
+      "body": "Request failed: Request cancelled",
+      "time": 78394,
+      "size": 0,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1777318730711",
+    "timestamp": 1777318730711,
+    "request": {
+      "id": "1777318430288",
+      "name": "New Request",
+      "method": "GET",
+      "url": "http://localhost:8080/stream",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "none"
+      },
+      "auth": {
+        "type": "none"
+      }
+    },
+    "response": {
+      "status": 0,
+      "statusText": "Error",
+      "headers": {},
+      "body": "Request failed: terminated",
+      "time": 300419,
+      "size": 0,
+      "cookies": []
+    }
+  }
+]
